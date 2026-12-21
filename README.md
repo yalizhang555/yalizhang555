@@ -4,4 +4,4 @@ I’m an M.S. student in Statistical Data Science at Texas A&M University. My in
 
 I’m seeking a **Summer 2027 internship** in data science or analytics.
 
-[Website](https://yalizhang555.github.io/) · [LinkedIn](https://www.linkedin.com/in/yali-zhang-statistics/) · [Google Scholar](https://scholar.google.com/citations?user=-P1atr0AAAAJ) · [Email](mailto:yalizhang@tamu.edu) · [Résumé](https://raw.githubusercontent.com/yalizhang555/yalizhang555/main/Yali_Zhang_Resume.pdf)
+[Website](https://yalizhang555.github.io/) · [LinkedIn](https://www.linkedin.com/in/yali-zhang-statistics/) · [Google Scholar](https://scholar.google.com/citations?user=-P1atr0AAAAJ) · [Email](mailto:yalizhang@tamu.edu) · [Résumé](https://yalizhang555.github.io/data/Yali_Zhang_Resume_2026.pdf)
